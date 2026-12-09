@@ -34,3 +34,15 @@ Next Generation post-quantum cryptography Public key infrastructure
 
 1. 关于混合后量子的并轨问题：在浏览器服务商或CA服务商尚未明确推进激进的纯后量子密码学前，暂不考虑强制并轨，而是只推荐升级至更具兼容性的混合PQC，纯PQC作为实验性方案。
 2. 关于HQC和双后量子混合（PQ-PQ Hybrid）问题：在没有国家级机构明确推进双后量子混合规范前，不做考虑。
+
+## License
+
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-blue.svg)](https://creativecommons.org/licenses/by/4.0/)
+
+Copyright © 2026 @phil616
+
+Unless otherwise specified, all documentation in this
+repository is licensed under the Creative Commons
+Attribution 4.0 International License (CC BY 4.0).
+
+https://creativecommons.org/licenses/by/4.0/
