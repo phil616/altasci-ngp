@@ -75,3 +75,7 @@ AES-128、AES-256 或 ChaCha20 等 TLS 密码套件是独立的对称密码维�
 - [OpenSSL 3.5 list](https://docs.openssl.org/3.5/man1/openssl-list/)
 - [OpenSSL 3.5 SSL_CONF_cmd](https://docs.openssl.org/3.5/man3/SSL_CONF_cmd/)
 - [OpenSSL 3.5 TLS groups](https://docs.openssl.org/3.5/man3/SSL_CTX_set1_curves/)
+
+## 纯后量子 HTTPS 实验
+
+[纯后量子 HTTPS 实验部署（TEST ONLY）](./pure-pqc-https/README.md)：交互式 ML-DSA CA 与 HTTPS 证书签发、独立纯 ML-KEM-1024 NGINX 配置、Chrome 企业策略及故障排查。
