@@ -30,6 +30,11 @@ Next Generation post-quantum cryptography Public key infrastructure
 4. 建立符合后量子标准的密码学工具，详见[后量子密码学工具](./docs/后量子密码学工具.md)
 5. 其他目标
 
+## 具体项目列表
+
+1. [altasci-pqc-stunnel](https://github.com/phil616/altasci-pqc-stunnel) - 内置OpenSSL的支持纯后量子的Stunnel mTLS隧道
+2. [altasci-pqc-lab](https://github.com/phil616/altasci-pqc-lab) - AltasCI的后量子实验室，构建纯后量子的CA机构
+
 ## 注意事项
 
 1. 关于混合后量子的并轨问题：在浏览器服务商或CA服务商尚未明确推进激进的纯后量子密码学前，暂不考虑强制并轨，而是只推荐升级至更具兼容性的混合PQC，纯PQC作为实验性方案。
