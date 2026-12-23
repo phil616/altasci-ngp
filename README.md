@@ -24,16 +24,17 @@ Next Generation post-quantum cryptography Public key infrastructure
 
 ## 项目目标
 
-1. 建立符合后量子标准的CA机构和基础设施，详见[后量子CA](./docs/后量子CA.md)
-2. 建立符合后量子标准的通信信道，详见[后量子信道基础设施](./docs/后量子信道基础设施.md)
-3. 建立符合后量子标准的Web基础设施，详见[后量子Web基础设施](./docs/后量子Web基础设施.md)
-4. 建立符合后量子标准的密码学工具，详见[后量子密码学工具](./docs/后量子密码学工具.md)
+1. 建立符合后量子标准的CA机构和基础设施，详见[后量子CA](./docs/后量子CA.md)，目前完成了纯后量子CA的构建和测试。
+2. 建立符合后量子标准的通信信道，详见[后量子信道基础设施](./docs/后量子信道基础设施.md)，根据stunnel完成了支持纯PQC的mTLS隧道。
+3. 建立符合后量子标准的Web基础设施，详见[后量子Web基础设施](./docs/后量子Web基础设施.md)，目前nginx和OpenResty主流已经支持PQC证书。
+4. 建立符合后量子标准的密码学工具，详见[后量子密码学工具](./docs/后量子密码学工具.md)，目前纯后量子工具和生态基本满足需求。
 5. 其他目标
 
 ## 具体项目列表
 
 1. [altasci-pqc-stunnel](https://github.com/phil616/altasci-pqc-stunnel) - 内置OpenSSL的支持纯后量子的Stunnel mTLS隧道
 2. [altasci-pqc-lab](https://github.com/phil616/altasci-pqc-lab) - AltasCI的后量子实验室，构建纯后量子的CA机构
+3. [altasci-trust-certs](https://github.com/phil616/altasci-trust-certs) - AltasCI公开的证书库
 
 ## 注意事项
 
